@@ -1,10 +1,11 @@
 ## Hi, I'm Maihemuti Jiewulan
 
-Software developer in Melbourne. I graduated from Monash University (Bachelor of Information Technology, Software Development) in October 2026, and I build full-stack web apps, cloud systems and iOS apps.
+Software and Cloud Engineer in Melbourne. I graduated from Monash University (Bachelor of Information Technology, Software Development) in December 2026, and I build full-stack web apps, cloud systems and mobile apps.
 
-- Built and run a live booking platform for a Melbourne lash studio: [blinklash.org](https://blinklash.org)
+- Software and Cloud Engineer at Xirang, an early-stage AI health assistant startup (since October 2026): React Native iOS app, Linux cloud server with Docker, PostgreSQL, HTTPS and verified backups, and an LLM memory feature
+- Built a live booking platform for a Melbourne lash studio as a freelance developer (May to October 2026), still in use: [blinklash.org](https://blinklash.org)
 - Main contributor on Occubuy, a fintech SDK that won **Best Project in Category** at Monash's 2026 Industry Experience Expo
-- Open to graduate and junior software engineering roles
+- Open to graduate and junior software, cloud and DevOps roles
 
 ### Featured projects
 
@@ -20,10 +21,10 @@ Software developer in Melbourne. I graduated from Monash University (Bachelor of
 ### Tech I use
 
 - **Languages:** TypeScript, JavaScript, Python, C#, Swift, Java, PHP, SQL
-- **Web and APIs:** React, Next.js, Node.js, Express, FastAPI, ASP.NET Core
+- **Web, mobile and APIs:** React, React Native (Expo), Next.js, Node.js, Express, FastAPI, ASP.NET Core
 - **Data:** PostgreSQL, MongoDB, MySQL, DynamoDB
-- **Cloud and DevOps:** AWS, Google Cloud, Docker, Kubernetes, Vercel, Render, GitLab CI
-- **Testing:** pytest, Vitest, Postman
+- **Cloud and DevOps:** AWS, Google Cloud, Docker, Kubernetes, Linux, Caddy, Vercel, Render, GitHub Actions, GitLab CI
+- **Testing:** pytest, Vitest, xUnit, XCUITest, Postman
 
 ### Contact
 
