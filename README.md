@@ -4,7 +4,7 @@ Software and Cloud Engineer in Melbourne. I graduated from Monash University (Ba
 
 - Software and Cloud Engineer at Xirang, an early-stage AI health assistant startup (since October 2026): React Native iOS app, Linux cloud server with Docker, PostgreSQL, HTTPS and verified backups, and an LLM memory feature
 - Built a live booking platform for a Melbourne lash studio as a freelance developer (May to October 2026), still in use: [blinklash.org](https://blinklash.org)
-- Main contributor on Occubuy, a fintech SDK that won **Best Project in Category** at Monash's 2026 Industry Experience Expo
+- Main contributor on Occubuy, an embeddable fintech widget and API that won **Best Project in Category** at Monash's 2026 Industry Experience Expo
 - Open to graduate and junior software, cloud and DevOps roles
 
 ### Featured projects
@@ -16,7 +16,7 @@ Software and Cloud Engineer in Melbourne. I graduated from Monash University (Ba
 | [UniMate](https://github.com/JawlanM/UniMate) | Student jobs marketplace: iOS app with its own web API | SwiftUI, ASP.NET Core 8, PostgreSQL |
 | [SmartPark](https://github.com/JawlanM/SmartPark) | Parking space detection platform on Google Cloud, with autoscaling and load testing | Python, Docker, Kubernetes (GKE) |
 | [Arborist Business System](https://github.com/JawlanM/tree_service_php) | Admin and staff system for a tree-care business: customers, quotes, shifts and equipment | PHP, CakePHP 5, MySQL |
-| Occubuy (private) | Rental readiness score SDK and partner portal integration using Open Banking. Code is private at the client's request. | TypeScript, Node.js, MongoDB |
+| Occubuy (private) | Embeddable rental score widget and API, with partner portal integration, using Open Banking. Code is private at the client's request. | TypeScript, Node.js, MongoDB |
 
 ### Tech I use
 
